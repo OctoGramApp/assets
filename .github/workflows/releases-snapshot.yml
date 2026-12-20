@@ -1,0 +1,30 @@
+name: Releases snapshot
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api 'repos/OctoGramApp/OctoGram/releases?per_page=100' --paginate --slurp | jq -c 'add' > releases.json.tmp
+          jq -e 'length > 0' releases.json.tmp
+          mv releases.json.tmp releases.json
+
+      - name: Commit changes
+        run: |
+          git add releases.json
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Update releases snapshot"
+          git push
