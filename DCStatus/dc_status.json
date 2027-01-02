@@ -2,41 +2,41 @@
     "status": [
         {
             "dc_id": 1,
-            "ping": 125,
+            "ping": 349,
             "dc_status": 2,
-            "last_down": 1785722780,
-            "last_lag": 1785723505
+            "last_down": 1798916355,
+            "last_lag": 1798916386
         },
         {
             "dc_id": 2,
-            "ping": 41,
+            "ping": 37,
             "dc_status": 1,
-            "last_down": 1785722780,
-            "last_lag": 1785693233
+            "last_down": 1797710399,
+            "last_lag": 1798916027
         },
         {
             "dc_id": 3,
-            "ping": 127,
+            "ping": 346,
             "dc_status": 2,
-            "last_down": 1785722780,
-            "last_lag": 1785723505
+            "last_down": 1798916355,
+            "last_lag": 1798916386
         },
         {
             "dc_id": 4,
-            "ping": 39,
+            "ping": 37,
             "dc_status": 1,
-            "last_down": 1785722780,
-            "last_lag": 1785693233
+            "last_down": 1797710399,
+            "last_lag": 1798916027
         },
         {
             "dc_id": 5,
-            "ping": 197,
+            "ping": 225,
             "dc_status": 1,
-            "last_down": 1785722780,
-            "last_lag": 1785693233
+            "last_down": 1798916355,
+            "last_lag": 1798641090
         }
     ],
-    "last_refresh": 1785723505,
-    "refresh_in_time": 35,
+    "last_refresh": 1798916386,
+    "refresh_in_time": 14,
     "is_refreshing": false
 }
